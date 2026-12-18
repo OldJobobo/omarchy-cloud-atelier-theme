@@ -1,0 +1,78 @@
+/* Cloud Atelier · GTK */
+@define-color background #0c151d;
+@define-color lighter_bg #13222d;
+@define-color selection #1d3442;
+@define-color muted #516471;
+@define-color dark_fg #aabbc3;
+@define-color foreground #e5eef0;
+@define-color light_fg #f4f8f7;
+@define-color bright_fg #fbfdfc;
+@define-color red #ef7c79;
+@define-color orange #ed9558;
+@define-color yellow #e0b75f;
+@define-color green #79b078;
+@define-color cyan #55aeb2;
+@define-color blue #61a6df;
+@define-color magenta #a699df;
+@define-color brown #c29378;
+@define-color dark_bg #070e13;
+@define-color darker_bg #030709;
+@define-color bright_red #ffaba0;
+@define-color bright_yellow #ffdb91;
+@define-color bright_green #a4d79a;
+@define-color bright_cyan #88dcd6;
+@define-color bright_blue #95cefa;
+@define-color bright_magenta #cbc2ff;
+
+@define-color focus @blue;
+@define-color surface @lighter_bg;
+@define-color raised_surface @selection;
+@define-color secondary_text @dark_fg;
+@define-color muted_text @muted;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @dark_bg;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @lighter_bg;
+@define-color headerbar_fg_color @foreground;
+@define-color card_bg_color @lighter_bg;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @lighter_bg;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+@define-color sidebar_backdrop_color @darker_bg;
+@define-color headerbar_backdrop_color @dark_bg;
+
+@define-color accent_bg_color @blue;
+@define-color accent_fg_color @dark_bg;
+@define-color accent_color @bright_blue;
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @dark_bg;
+@define-color destructive_color @bright_red;
+@define-color error_bg_color @red;
+@define-color error_fg_color @dark_bg;
+@define-color error_color @bright_red;
+@define-color success_bg_color @green;
+@define-color success_fg_color @dark_bg;
+@define-color success_color @bright_green;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @dark_bg;
+@define-color warning_color @bright_yellow;
+@define-color borders alpha(@muted, 0.72);
+@define-color unfocused_borders alpha(@muted, 0.45);
+
+/* GTK 3 */
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection;
+@define-color theme_selected_fg_color @bright_fg;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @dark_fg;
+@define-color content_view_bg @background;
+@define-color text_view_bg @background;

@@ -1,0 +1,68 @@
+# Cloud Atelier · OldJobobo
+mode = "dark"
+accent = "#61a6df"
+cursor = "#fbfdfc"
+selection_foreground = "#fbfdfc"
+selection_background = "#1d3442"
+active_border_color = "#61a6df"
+active_tab_background = "#1d3442"
+
+# Glass, paper and shadow
+bg = "#0c151d"                    # base00 · Night Navy
+background = "#0c151d"
+lighter_bg = "#13222d"            # base01 · Window Glass
+lighter_background = "#13222d"
+selection = "#1d3442"             # base02 · Storm Pane
+muted = "#516471"                 # base03 · Harbor Gray
+dark_fg = "#aabbc3"               # base04 · Drafting Gray
+dark_foreground = "#aabbc3"
+fg = "#e5eef0"                    # base05 · Cloud White
+foreground = "#e5eef0"
+light_fg = "#f4f8f7"              # base06 · High Cloud
+light_foreground = "#f4f8f7"
+bright_fg = "#fbfdfc"             # base07 · Sun White
+bright_foreground = "#fbfdfc"
+
+# The painter’s box
+red = "#ef7c79"                   # base08 · Terracotta
+orange = "#ed9558"                # base09 · Workshop Orange
+yellow = "#e0b75f"                # base0A · Drafting Brass
+green = "#79b078"                 # base0B · Leaf Green
+cyan = "#55aeb2"                  # base0C · Glass Cyan
+blue = "#61a6df"                  # base0D · Sky Blue
+magenta = "#a699df"               # base0E · Hydrangea
+brown = "#c29378"                 # base0F · Red Cedar
+
+# Base24 extension
+dark_bg = "#070e13"               # base10 · Deep Sill
+dark_background = "#070e13"
+darker_bg = "#030709"             # base11 · Hull Shadow
+darker_background = "#030709"
+bright_red = "#ffaba0"            # base12 · Sunset Clay
+bright_yellow = "#ffdb91"         # base13 · Sunlit Paper
+bright_green = "#a4d79a"          # base14 · Pale Leaf
+bright_cyan = "#88dcd6"           # base15 · Sea Foam
+bright_blue = "#95cefa"           # base16 · Open Sky
+bright_magenta = "#cbc2ff"        # base17 · Lilac Mist
+
+# A narrow band of white between sky and water, also used by the generated Lua.
+hyprland_active_border = "rgba(61a6dfff) rgba(61a6dfff) rgba(95cefaff) rgba(fbfdfcff) rgba(88dcd6ff) rgba(55aeb2ff) rgba(55aeb2ff) 88deg"
+hyprland_inactive_border = "rgba(516471db)"
+
+# ANSI aliases
+color0 = "#0c151d"
+color1 = "#ef7c79"
+color2 = "#79b078"
+color3 = "#e0b75f"
+color4 = "#61a6df"
+color5 = "#a699df"
+color6 = "#55aeb2"
+color7 = "#e5eef0"
+color8 = "#516471"
+color9 = "#ffaba0"
+color10 = "#a4d79a"
+color11 = "#ffdb91"
+color12 = "#95cefa"
+color13 = "#cbc2ff"
+color14 = "#88dcd6"
+color15 = "#fbfdfc"

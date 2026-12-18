@@ -1,0 +1,36 @@
+system: "base24"
+name: "Cloud Atelier"
+slug: "cloud-atelier"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- glass, paper and shadow ---
+  base00: "#0C151D" # Night Navy      - default background
+  base01: "#13222D" # Window Glass    - panel background
+  base02: "#1D3442" # Storm Pane      - selection background
+  base03: "#516471" # Harbor Gray     - comments and line numbers
+  base04: "#AABBC3" # Drafting Gray   - secondary foreground
+  base05: "#E5EEF0" # Cloud White     - default foreground
+  base06: "#F4F8F7" # High Cloud      - light foreground
+  base07: "#FBFDFC" # Sun White       - brightest foreground
+
+  # --- the painter’s box ---
+  base08: "#EF7C79" # Terracotta      - red / errors
+  base09: "#ED9558" # Workshop Orange - orange / markers
+  base0A: "#E0B75F" # Drafting Brass  - yellow / warnings
+  base0B: "#79B078" # Leaf Green      - green / success
+  base0C: "#55AEB2" # Glass Cyan      - cyan / information
+  base0D: "#61A6DF" # Sky Blue        - blue / focus
+  base0E: "#A699DF" # Hydrangea       - magenta / keywords
+  base0F: "#C29378" # Red Cedar       - brown / special
+
+  # --- base24 extension ---
+  base10: "#070E13" # Deep Sill       - darker background
+  base11: "#030709" # Hull Shadow     - darkest background
+  base12: "#FFABA0" # Sunset Clay     - bright red
+  base13: "#FFDB91" # Sunlit Paper    - bright yellow
+  base14: "#A4D79A" # Pale Leaf       - bright green
+  base15: "#88DCD6" # Sea Foam        - bright cyan
+  base16: "#95CEFA" # Open Sky        - bright blue
+  base17: "#CBC2FF" # Lilac Mist      - bright magenta

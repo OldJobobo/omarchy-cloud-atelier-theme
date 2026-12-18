@@ -1,0 +1,155 @@
+# Cloud Atelier · sky, white sail and water
+
+[bar]
+background = "#0c151d"
+background-alpha = 0.97
+text = "#e5eef0"
+active = "#ed9558"
+scale-with-font = true
+size-horizontal = 27
+size-vertical = 29
+
+[hyprland]
+active-border = "#61a6df #61a6df #95cefa #fbfdfc #88dcd6 #55aeb2 #55aeb2 88deg"
+active-border-foreground = "#95cefa #fbfdfc #88dcd6 0deg"
+
+# Control borders take literal stops. Surfaces below can reference the frame.
+[controls]
+normal-color = "#e5eef0"
+normal-fill-alpha = 0.04
+normal-border = "#aabbc3"
+normal-border-width = 1
+normal-border-alpha = 0.39
+hover-cursor-color = "#95cefa"
+hover-cursor-fill-alpha = 0.12
+hover-cursor-border = "#61a6df"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.85
+focus-color = "#95cefa"
+focus-fill-alpha = 0.13
+focus-border = "#61a6df #95cefa #fbfdfc #88dcd6 #55aeb2 0deg"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#ffdb91"
+selected-fill-alpha = 0.15
+selected-border = "#ed9558"
+selected-border-width = 1
+selected-border-alpha = 0.95
+pressed-color = "#61a6df"
+pressed-fill-alpha = 0.24
+selection-color = "#61a6df"
+selection-fill-alpha = 0.30
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+control-gap = 8
+control-padding-x = 12
+control-padding-y = 6
+input-padding-y = 7
+control-height = 30
+popup-row-height = 32
+row-padding-x = 14
+row-gap = 8
+label-gap = 5
+panel-gap = 14
+panel-padding = 18
+popup-padding = 14
+
+[font]
+base-size = 12
+heading = 16
+title = 14
+display = 24
+
+[popups]
+background = "#13222d"
+background-alpha = 0.98
+text = "#e5eef0"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+
+[tooltip]
+background = "#070e13"
+background-alpha = 0.99
+text = "#f4f8f7"
+border = "#55aeb2"
+border-width = 1
+border-alpha = 0.90
+
+[notifications]
+background = "#13222d"
+background-alpha = 0.98
+text = "#e5eef0"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+countdown = "#ed9558"
+
+# The orange stroke marks the chosen page. Keep the paper dark for search paths.
+[launcher]
+background = "#0c151d"
+background-alpha = 0.97
+text = "#fbfdfc"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+scrim = "#070e13"
+scrim-alpha = 0.44
+selected-background = "#1d3442"
+selected-background-alpha = 1.0
+selected-text = "#fbfdfc"
+selected-border = "#ed9558"
+selected-border-alpha = 1.0
+selected-border-width = "0 0 0 3"
+
+[menu]
+background = "#0c151d"
+background-alpha = 0.97
+text = "#fbfdfc"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 2
+scrim = "#070e13"
+scrim-alpha = 0.44
+selected-background = "#1d3442"
+selected-background-alpha = 1.0
+selected-text = "#fbfdfc"
+selected-border = "#ed9558"
+selected-border-alpha = 1.0
+selected-border-width = "0 0 0 3"
+
+[polkit]
+background = "#13222d"
+background-alpha = 0.99
+text = "#e5eef0"
+text-error = "#ffaba0"
+border = "hyprland.active-border"
+border-error = "#ef7c79"
+border-width = 2
+border-alpha = 1.0
+scrim = "#030709"
+scrim-alpha = 0.58
+accent = "#ed9558"
+
+[lock]
+background = "#0c151d"
+background-alpha = 0.97
+text = "#f4f8f7"
+placeholder = "#aabbc3"
+text-error = "#ffaba0"
+border = "#aabbc3"
+border-active = "hyprland.active-border"
+border-error = "#ef7c79"
+border-width = 2
+border-alpha = 0.96
+selection = "#61a6df"
+selection-alpha = 0.32
+
+[image-picker]
+text = "#fbfdfc"
+selected-border = "#ed9558"
+selected-border-alpha = 1.0
+unselected-border = "#aabbc3"
+unselected-border-alpha = 0.55
